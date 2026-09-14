@@ -1,73 +1,62 @@
-# React + TypeScript + Vite
+# Salman Faris — Finance & Accounting Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Professional portfolio website for Salmanul Faris MK, CMA (USA) qualified Finance & Accounting professional.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio showcases experience and capabilities across:
 
-## React Compiler
+- Accounting & Finance Operations
+- General Ledger & Financial Reporting
+- Financial Analysis & FP&A
+- Receivables & Working Capital
+- Saudi VAT & ZATCA Compliance
+- ERP, Advanced Excel, Power BI & Finance Automation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Experience
 
-## Expanding the ESLint configuration
+### Finance & Accounting Executive — Back Office
+Durrat Al Saoud Trading Company, Saudi Arabia
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Key areas:
+- Accounts Receivable & customer outstanding analysis
+- Receivables ageing and collection forecasting
+- Saudi VAT schedules and reconciliation
+- Management reporting and financial analysis
+- Excel VBA and finance reporting automation
+- Power BI dashboards
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Accounts Executive
+CODO AI Innovations, Kerala, India
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Key areas:
+- General Ledger and journal entries
+- Trial Balance and financial statement preparation
+- AP/AR management
+- Bank and account reconciliation
+- Budget vs Actual and variance analysis
+- MIS reporting and financial forecasting
+- Accounting and finance automation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Technologies & Tools
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- Odoo ERP
+- Zoho Books
+- Tally ERP
+- Microsoft Excel
+- Excel VBA
+- Power BI
+- n8n
+- Supabase
+- React
+- TypeScript
+- Vite
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Website
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Built using React, TypeScript and Vite, with Supabase integration.
+
+## Contact
+
+**Salmanul Faris MK**  
+CMA (USA) Qualified Finance & Accounting Professional
